@@ -38,7 +38,7 @@
     }                                                                          \
     debug
 
-#define OX_STATIC_ASSERT(x, y) static_assert(x, y)
+#define OX_STATIC_ASSERT(x, y) static_assert(x, "OMNIX: " y)
 
 #define OX_FORCE_INLINE inline
 

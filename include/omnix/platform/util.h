@@ -53,7 +53,7 @@ constexpr _Tp &&forward(typename remove_reference<_Tp>::type &__t) noexcept {
 template <typename _Tp>
 [[__nodiscard__, __gnu__::__always_inline__]]
 constexpr _Tp &&forward(typename remove_reference<_Tp>::type &&__t) noexcept {
-    static_assert(
+    OX_STATIC_ASSERT(
         !is_lvalue_reference<_Tp>::value,
         "ox::forward must not be used to convert an rvalue to an lvalue");
     return static_cast<_Tp &&>(__t);
